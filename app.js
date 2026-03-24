@@ -208,3 +208,8 @@ slides.style.transform = "translateX(-" + slideIndex * 100 + "%)"
 }
 
 setInterval(nextSlide,4000)
+
+// Exporta para os testes
+if (typeof module !== 'undefined') {
+  module.exports = { clientes, pets, produtos, carrinho, criarCliente, cadastrarPet, criarProduto, adicionarCarrinho, removerCarrinho, calcularTotal, finalizarCompra, nextSlide, slideIndex: 0 };
+}
